@@ -1,0 +1,14 @@
+{
+  "name": "orrery-observable-universe",
+  "version": "1.0.0",
+  "description": "An interactive 3D telescope from your backyard to the edge of the observable universe.",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
